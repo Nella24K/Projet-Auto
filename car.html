@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion de Véhicules</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #073b6e; /* Bleu nuit */
+            color: white; /* Écriture en blanc */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 240vh;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+            background-color: #0074D9; /* Bleu clair */
+            border-radius: 10px;
+            
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #FFA500; /* Orange */
+            font-size: 45px;
+        }
+
+        .group {
+            margin-bottom: 20px;
+        }
+
+        label, h2, h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="date"], select {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        input[type="submit"] {
+            background-color: #FFA500; /* Orange */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #FF8C00; /* Orange foncé */
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>GESTION DE VÉHICULES</h1>
+        <div>
+            <label><h2>Immatriculation du véhicule :</h2></label>
+            <input type="text" size="40" maxlength="300" placeholder="Le numéro d'immatriculation du véhicule">
+        </div>
+        <div class="group">
+            <label><h2>Type de véhicule :</h2></label>
+            <select name="vehicules">
+                <option value="0" label="Choisir le type du véhicule"></option>
+                <option value="Moto" label="Moto"></option>
+                <option value="Voiture" label="Voiture"></option>
+                <option value="Mini-car" label="Mini-car"></option>
+                <option value="Camion" label="Camion"></option>
+            </select>
+        </div>
+        <div class="group">
+            <label><h2>Marque du véhicule :</h2></label>
+            <select name="vehicules">
+                <option value="0" label="Choisir la marque du véhicule"></option>
+                <option value="Marque1" label="Marque1"></option>
+                <option value="Marque2" label="Marque2"></option>
+                <option value="Marque3" label="Marque3"></option>
+                <option value="Marque4" label="Marque4"></option>
+            </select>
+        </div>
+        <div class="group">
+            <label><h2>Modèle du véhicule :</h2></label>
+            <input type="text" size="30" maxlength="300" placeholder="Inscrire le modèle du véhicule">
+        </div>
+        <div class="group">
+            <label><h2>Type d'énergie :</h2></label>
+            <select name="energies">
+                <option value="0" label="Choisir le type d'énergie utilisée"></option>
+                <option value="Energie1" label="Energie1"></option>
+                <option value="Energie2" label="Energie2"></option>
+                <option value="Energie3" label="Energie3"></option>
+                <option value="Energie4" label="Energie4"></option>
+            </select>
+        </div>
+
+        <div class="group">
+            <p><h3>Date de la première immatriculation :</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <p><h3>Date de la deuxieme immatriculation :</h3></p>
+            <input type="date">
+        </div>
+        
+        <div class="group">
+            <p><h3>Date d'acquisition du véhicule :</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <label><h2>Numero de chaset du véhicule :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Kilométrage du véhicule :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Kilométrage de l'année précédente :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Véhicule attribué à l'agence :</h2></label>
+            <select name="agences">
+                <option value="0" label="Choisir une agence"></option>
+                <option value="Keneya" label="Keneya"></option>
+                <option value="Annaneraie" label="Annaneraie"></option>
+                <option value="Abobo-doumé" label="Abobo-doumé"></option>
+                <option value="Toits-rouge" label="Toits-rouge"></option>
+                <option value="Niangon" label="Niangon"></option>
+                <option value="Kouté" label="Kouté"></option>
+                <option value="Sikensi" label="Sikensi"></option>
+                <option value="Grand-lahou" label="Grand-lahou"></option>
+                <option value="N'douci" label="N'douci"></option>
+                <option value="Tiassalé" label="Tiassalé"></option>
+                <option value="Dabou" label="Dabou"></option>
+                <option value="N'zianoua" label="N'zianoua"></option>
+            </select>
+        </div>
+        <div class="group">
+            <label><h2>Conducteur du véhicule :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <p><h3>Date d'attribution du véhicule à l'agence :</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <p><h3>Date d'attribution du véhicule au conducteur :</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <p><h3>Date de mise en circulation:</h3></p>
+            <input type="date">
+        </div>
+        <div>
+            <input name="VALIDER" type="submit" value="ENVOYER">
+
+</body>
+</html>

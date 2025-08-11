@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Assurances</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #001f3f; /* Bleu nuit */
+            color: white; /* Écriture en blanc */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 800px;
+            padding: 20px;
+            background-color: #0074D9; /* Bleu clair */
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #FFA500; /* Orange */
+        }
+
+        .group {
+            margin-bottom: 20px;
+        }
+
+        label, h2 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="date"], input[type="file"], select {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        input[type="submit"] {
+            background-color: #FFA500; /* Orange */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #FF8C00; /* Orange foncé */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GESTION DES ASSURANCES</h1>
+        <div class="group">
+            <label><h2>Numéro de Police d'Assurance :</h2></label>
+            <input type="text" id="numero" size="30" maxlength="250" placeholder="Entrez le numéro de police d'assurance">
+        </div>
+        <div class="group">
+            <label><h2>Date de Début :</h2></label>
+            <input type="date" id="dateDebut">
+        </div>
+        <div class="group">
+            <label><h2>Date de Fin :</h2></label>
+            <input type="date" id="dateFin">
+        </div>
+        <div class="group">
+            <label><h2>Date de Prise d'Assurance :</h2></label>
+            <input type="date" id="datePrise">
+        </div>
+        <div class="group">
+            <label><h2>Compagnie d'Assurance :</h2></label>
+            <input type="text" id="compagnie" size="30" maxlength="250" placeholder="Entrez le nom de la compagnie d'assurance">
+        </div>
+        <div class="group">
+            <label><h2>Télécharger des Documents :</h2></label>
+            <input type="file" id="documents" multiple>
+        </div>
+        <div>
+            <input name="Valider" type="submit" value="ENVOYER" onclick="planifierNotification()">
+        </div>
+    </div>
+    <script>
+        function planifierNotification() {
+            const dateFin = new Date(document.getElementById('dateFin').value);
+            const maintenant = new Date();
+            const difference = dateFin.getTime() - maintenant.getTime();
+            const unJour = 24 * 60 * 60 * 1000;
+
+            if (difference > unJour) {
+                setTimeout(() => {
+                    alert("Votre assurance arrive à expiration demain !");
+                }, difference - unJour);
+            }
+        }
+    </script>
+</body>
+</html>

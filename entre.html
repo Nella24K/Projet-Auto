@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Entretien et Maintenance</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0f467e; /* Bleu nuit */
+            color: white; /* Écriture en blanc */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            
+        }
+
+        .container {
+            width: 800px;
+            max-width: 800%;
+            padding:20px;
+         /* Bleu clair */
+            border-radius: 10px;
+            box-shadow: 10 10 10px;
+            height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #FFA500; /* Orange */
+            height: 10vh;
+            font-size: 45px;
+        }
+
+        .group {
+            margin-bottom: 20px;
+        }
+
+        label, h2, h3 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"], input[type="date"], select {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        input[type="submit"] {
+            background-color: #FFA500; /* Orange */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #FF8C00; /* Orange foncé */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ENTRETIEN ET MAINTENANCE</h1>
+        <div class="group">
+            <label><h2>Immatriculation du véhicule:</h2></label>
+            <input type="text" size="30" maxlength="250" placeholder="Le numéro d'immatriculation">
+        </div>
+        <div class="group">
+            <p><h3>Dernier contrôle technique:</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <p><h3>Prochain contrôle technique:</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <label><h2>Kilométrage de la dernière vidange :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Vidange à faire ?</h2></label>
+            <select name="vidange">
+                <option value="0" label="Choisir"></option>
+                <option value="Oui" label="Oui"></option>
+                <option value="Non" label="Non"></option>
+            </select>
+        </div>
+        <div class="group">
+            <label><h2>Cadence courroie :</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Kilométrage dernière courroie:</h2></label>
+            <input type="text" size="30" maxlength="250">
+        </div>
+        <div class="group">
+            <label><h2>Courroie à remplacer ?</h2></label>
+            <select name="courroie">
+                <option value="0" label="Choisir"></option>
+                <option value="Oui" label="Oui"></option>
+                <option value="Non" label="Non"></option>
+            </select>
+        </div>
+        <div>
+            <input name="Valider" type="submit" value="ENVOYER">
+        </div>
+    </div>
+</body>
+</html>
+
+</body>
+</html>

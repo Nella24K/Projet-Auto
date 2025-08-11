@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONDUCTEURS</title>
+    
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Conducteurs</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #001f3f; /* Bleu nuit */
+            color: white; /* Écriture en blanc */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 800px;
+            padding: 20px;
+            background-color: #07447a; /* Bleu clair */
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #FFA500; /* Orange */
+        }
+
+        .group {
+            margin-bottom: 20px;
+        }
+
+        label, h2, h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="date"], input[type="file"], select {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 5px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        input[type="submit"] {
+            background-color: #FFA500; /* Orange */
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #FF8C00; /* Orange foncé */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GESTION DES CONDUCTEURS</h1>
+        <div class="group">
+            <label><h2>Nom et prénom(s) du conducteur :</h2></label>
+            <input type="text" size="40" maxlength="300">
+        </div>
+        <div class="group">
+            <p><h3>Date de naissance du conducteur :</h3></p>
+            <input type="date">
+        </div>
+        <div class="group">
+            <label><h2>Poste du conducteur :</h2></label>
+            <input type="text" size="40" maxlength="300">
+        </div>
+        <div class="group">
+            <label><h2>Dossier du conducteur :</h2></label>
+
+          Permis de conduire   <input type="file" name="file">  
+            CNI <input type="file" name="file">
+           Autre <input type="file" name="file">
+        </div>
+        <div class="group">
+            <label><h2>Véhicule attribué :</h2></label>
+            <input type="text" size="30" maxlength="300">
+        </div>
+        <div>
+            <input name="VALIDER" type="submit" value="ENVOYER">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Carte de la Côte d'Ivoire</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+        <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+        <style>
+            html, body {
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            #mapid {
+                height: 100%;
+                width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="mapid"></div>
+        <script>
+            var map = L.map('mapid').setView([7.53998, -5.54708], 6); // Coordonnées approximatives du centre de la Côte d'Ivoire
+    
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 18,
+                attribution: '© OpenStreetMap contributors'
+            }).addTo(map);
+    
+            // Ajouter des marqueurs pour des villes spécifiques
+            L.marker([5.30966, -4.01266]).addTo(map) // Abidjan
+                .bindPopup('Abidjan')
+                .openPopup();
+    
+            L.marker([5.325, -4.3767]).addTo(map) // Dabou
+                .bindPopup('Dabou');
+    
+            L.marker([5.1364, -5.0238]).addTo(map) // Grand-Lahou
+                .bindPopup('Grand-Lahou');
+    
+            L.marker([5.675, -4.567]).addTo(map) // Sikensi
+                .bindPopup('Sikensi');
+    
+            L.marker([5.8981, -4.8208]).addTo(map) // Tiassalé
+                .bindPopup('Tiassalé');
+    
+            L.marker([5.8773, -4.9586]).addTo(map) // N'Douci
+                .bindPopup('Ndouci');
+    
+            L.marker([5.850, -4.915]).addTo(map) // N'Zianoua
+                .bindPopup('NZianoua');
+        </script>
+    </body>
+    </html>
+    
+    
+</body>
+</html>
